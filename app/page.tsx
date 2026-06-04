@@ -110,7 +110,7 @@ export default function Home() {
           </a>
 
           <a
-            href="/resume.pdf"
+            href="/Resume.pdf"
             target="_blank"
             className="border border-cyan-500 px-6 py-3 rounded-lg hover:bg-cyan-500/10 transition"
           >
